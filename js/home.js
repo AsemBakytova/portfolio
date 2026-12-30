@@ -7,7 +7,7 @@ const SLIT={W:['v',50],O:['v',50],R:['v',29],K:['v',27],U:['v',50],T:['h',21],F:
 function slit(el,c){const s=SLIT[c];if(!s)return;const w='.034em',d=s[0]==='v'?'90deg':'180deg';
  const m=`linear-gradient(${d},#000 calc(${s[1]}% - ${w}),transparent calc(${s[1]}% - ${w}) calc(${s[1]}% + ${w}),#000 calc(${s[1]}% + ${w}))`;el.style.webkitMaskImage=m;el.style.maskImage=m;}
 $$('[data-split]').forEach(el=>{const t=el.textContent;el.textContent='';const st=el.hasAttribute('data-stencil');
- [...t].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;if(st)slit(s,c);el.appendChild(s);});});
+ [...t].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c===' '?'\u00a0':c;if(st)slit(s,c);el.appendChild(s);});});
 ['row1','row2'].forEach(id=>{const r=document.getElementById(id);const t=r.dataset.text;let h='';
  for(let k=0;k<6;k++){[...t].forEach(c=>{h+=c===' '?'<span class="gap"></span>':`<span class="ch">${c}</span>`});h+='<span class="gap"></span>';}
  r.innerHTML=h;r.querySelectorAll('.ch').forEach(s=>slit(s,s.textContent));});
