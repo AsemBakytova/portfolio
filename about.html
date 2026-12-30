@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обо мне — Асема</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>if(sessionStorage.getItem("tr")==="1")document.documentElement.classList.add("tr")</script>
+</head>
+<body data-page="about">
+<main>
+  <section class="page-hero">
+    <div class="eyebrow">Обо мне</div>
+    <h1 class="serif" style="margin-top:20px"><span class="line"><span>Немного</span></span><span class="line"><span>о <em>себе</em></span></span></h1>
+  </section>
+  <section class="about-grid">
+    <div class="portrait-wrap reveal"><div class="portrait"></div></div>
+    <div>
+      <div id="about-text" class="reveal"></div>
+      <div class="skills" id="skills"></div>
+      <div class="eyebrow" style="margin-bottom:14px">Опыт</div>
+      <div class="timeline" id="timeline"></div>
+      <div style="margin-top:50px"><a class="btn" href="works.html"><span>Смотреть работы</span><span>→</span></a></div>
+    </div>
+  </section>
+<section class="cta" id="contact">
+  <div class="eyebrow reveal">Контакты</div>
+  <h2 class="serif reveal d1" style="margin-top:20px">Есть идея?<br><em>Напишите</em> мне</h2>
+  <a class="mail reveal d2" data-mail="text" href="#"></a>
+</section>
+<footer class="footer">
+  <span>© <span data-year></span> <span data-site="name"></span> — все права защищены</span>
+  <div class="socials" data-socials></div>
+</footer>
+</main>
+<script src="js/cases.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

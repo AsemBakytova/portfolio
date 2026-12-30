@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Работы — Асема</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>if(sessionStorage.getItem("tr")==="1")document.documentElement.classList.add("tr")</script>
+</head>
+<body data-page="works">
+<main>
+  <section class="page-hero">
+    <div class="eyebrow">Портфолио</div>
+    <h1 class="serif" style="margin-top:20px"><span class="line"><span>Мои <em>работы</em></span></span></h1>
+    <p>Подборка проектов и кейсов. Нажми на карточку, чтобы увидеть историю проекта.</p>
+  </section>
+  <div class="filters"></div>
+  <section class="works-band"><div class="cases" id="cases"></div></section>
+<section class="cta" id="contact">
+  <div class="eyebrow reveal">Контакты</div>
+  <h2 class="serif reveal d1" style="margin-top:20px">Есть идея?<br><em>Напишите</em> мне</h2>
+  <a class="mail reveal d2" data-mail="text" href="#"></a>
+</section>
+<footer class="footer">
+  <span>© <span data-year></span> <span data-site="name"></span> — все права защищены</span>
+  <div class="socials" data-socials></div>
+</footer>
+</main>
+<script src="js/cases.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
